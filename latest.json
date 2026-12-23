@@ -1,7 +1,7 @@
 ﻿{
-    "version":  "1.0.0.53",
-    "minimumSchema":  124,
-    "downloadUrl":  "https://github.com/morphing73/mmerp-releases/releases/download/v1.0.0.53/MMERP-Aggiornamento-1.0.0.53.exe",
-    "sha256":  "f849e2b99a8e32876677a91c7990e28bd8dd9fe92cef9da1092234199bef0133",
-    "releaseNotesUrl":  "https://github.com/morphing73/mmerp-releases/releases/tag/v1.0.0.53"
+    "version":  "1.0.0.54",
+    "minimumSchema":  125,
+    "downloadUrl":  "https://github.com/morphing73/mmerp-releases/releases/download/v1.0.0.54/MMERP-Aggiornamento-1.0.0.54.exe",
+    "sha256":  "2bd70abb1a70d23c8c59e0f9dc89d7413378aad4f7c05b84c5e086de9e7896a6",
+    "releaseNotesUrl":  "https://github.com/morphing73/mmerp-releases/releases/tag/v1.0.0.54"
 }
